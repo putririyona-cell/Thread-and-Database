@@ -1,6 +1,13 @@
 # Kafe Order Manager — Java Swing + Thread + JDBC (DAO)
 
 Latihan PBO: gabungan materi **JDBC** dan **Thread / Concurrency**.
+## Identitas Pembuat
+
+| Keterangan | Detail |
+| :--- | :--- |
+| **Nama** | PUTRI RIYONA IBTISAAMAH |
+| **NIM** | `F1D02510131` |
+| **Kelas** | 3B |
 
 ## Alur Singkat
 - User klik **Pesan** → tombol disable, label `Saving...` → di `DB-Thread` (SingleThreadExecutor)
