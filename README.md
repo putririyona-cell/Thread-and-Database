@@ -4,8 +4,8 @@ Aplikasi desktop Java Swing untuk mengelola data mahasiswa di database MySQL. Op
 
 | Informasi | Detail |
 |---|---|
-| Nama | **NI PUTU AYU DIAN SULASTRI** |
-| NIM | F1D02510021 |
+| Nama | **PUTRI RIYONA IBTISAAMAH** |
+| NIM | F1D02510131 |
 
 ## Fitur
 - Menampilkan data mahasiswa dalam tabel
